@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_desktop"
+        android:checkable="true"
+        android:title="Desktop site" />
+    <item
+        android:id="@+id/action_api_key"
+        android:title="Gemini API key" />
+    <item
+        android:id="@+id/action_reload"
+        android:title="Reload" />
+    <item
+        android:id="@+id/action_google_translate"
+        android:title="Open in Google Translate" />
+</menu>
